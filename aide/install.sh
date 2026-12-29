@@ -7,8 +7,10 @@ fi
 
 dnf install aide -y
 
-aide --init
-mv /var/lib/aide/aide.db.new.gz /var/lib/aide/aide.db.gz
+if [[ ! -f /var/lib/aide/aide.db.gz ]]; then
+    aide --init
+    mv /var/lib/aide/aide.db.new.gz /var/lib/aide/aide.db.gz
+fi
 
 cp aide-check.service /etc/systemd/system/
 cp aide-check.timer /etc/systemd/system/
