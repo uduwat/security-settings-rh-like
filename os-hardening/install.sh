@@ -43,7 +43,7 @@ cp 01-firewire-hardening.conf \
 # FIREWIRE
 echo "Adding audit rules..."
 
-cp 01-audit-rules.conf \
-   /etc/audit/rules.d/01-audit-rules.conf 
+cp 99-audit-rules.conf \
+   /etc/audit/rules.d/99-audit-rules.conf 
 
 echo "End"
