@@ -2,7 +2,7 @@
 Description=Daily AIDE File Integrity Check
 
 [Timer]
-OnCalendar=daily
+OnCalendar=*-*-* 21:00:00
 Persistent=true
 
 [Install]
