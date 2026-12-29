@@ -8,6 +8,7 @@ fi
 dnf install git -y
 git clone https://github.com/uduwat/security-settings-rh-like.git
 cd security-settings-rh-like
+git pull
 
 
 for DIR in */; do
