@@ -9,7 +9,10 @@ dnf install epel-release -y
 dnf install rkhunter -y
 
 rkhunter --update
-rkhunter --propupd
+
+if [[ ! -f /var/lib/rkhunter/db/rkhunter.dat ]]; then
+    rkhunter --propupd
+fi
 
 cp rkhunter-check.service /etc/systemd/system/
 cp rkhunter-check.timer /etc/systemd/system/
