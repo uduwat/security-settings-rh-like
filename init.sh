@@ -1,0 +1,17 @@
+#!/bin/env bash
+
+if [[ "$EUID" -ne 0 ]]; then
+  echo "Run as root"
+  exit 1
+fi
+
+git clone https://github.com/uduwat/security-settings-rh-like.git
+cd security-settings-rh-like.git
+
+
+for DIR in */; do
+    (
+        cd "$DIR"
+        bash install.sh
+    )
+done
