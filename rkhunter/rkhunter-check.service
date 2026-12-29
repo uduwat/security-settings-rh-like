@@ -1,0 +1,6 @@
+[Unit]
+Description=Rootkit Hunter Security Scan
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/rkhunter --check --skip-keypress --report-warnings-only
