@@ -1,0 +1,8 @@
+[sshd]
+enabled = true
+bantime = 1h
+findtime = 10m
+maxretry = 5
+port    = ssh
+logpath = %(sshd_log)s
+backend = %(sshd_backend)s
