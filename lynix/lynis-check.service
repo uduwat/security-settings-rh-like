@@ -1,6 +1,0 @@
-[Unit]
-Description=Lynis Security Audit
-
-[Service]
-Type=oneshot
-ExecStart=/usr/bin/lynis audit system --cronjob
