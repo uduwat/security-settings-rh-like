@@ -1,0 +1,6 @@
+[Unit]
+Description=ClamAV Malware Scan
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/clamscan --recursive --infected /home /root /tmp
